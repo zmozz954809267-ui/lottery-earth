@@ -1,0 +1,24 @@
+# OpenClaw internal
+.clawdhub/
+.clawhub/
+.openclaw/
+
+# Skills directory (if contains sensitive configs)
+skills/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
